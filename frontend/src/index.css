@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --color-navy-950: #070d18;
+  --color-navy-900: #0c1425;
+  --color-navy-800: #131f38;
+  --color-navy-700: #1c2c4f;
+  --color-navy-600: #273c68;
+  --color-pitch-500: #10b981;
+  --color-pitch-400: #34d399;
+  --color-gold-500: #f59e0b;
+  --color-gold-400: #fbbf24;
+  --color-seam-500: #f43f5e;
+}
+
+@layer base {
+  html {
+    background-color: #070d18;
+    color: #f1f5f9;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(ellipse 80% 50% at 20% -10%, rgba(16, 185, 129, 0.08), transparent),
+      radial-gradient(ellipse 60% 40% at 90% 0%, rgba(59, 130, 246, 0.07), transparent),
+      #070d18;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0c1425;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #273c68;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #385186;
+  }
+}
+
+.glass-card {
+  background: rgba(12, 20, 37, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  backdrop-filter: blur(8px);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
